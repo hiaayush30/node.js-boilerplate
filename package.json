@@ -1,0 +1,21 @@
+{
+  "name": "flight-booking-backend",
+  "version": "1.0.0",
+  "description": "a backend for a flight booking app",
+  "license": "ISC",
+  "author": "Aayush",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./dist/index.js",
+    "build": "npx tsc -b",
+    "dev": "npm run build && npm run start"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "http-status-codes": "^2.3.0",
+    "typescript": "^5.9.3"
+  }
+}
