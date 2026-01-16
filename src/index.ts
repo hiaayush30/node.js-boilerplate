@@ -1,12 +1,10 @@
 import { PORT } from "./config/index.js";
 import express from "express";
+import apiRoutes from "./routes/index.js";
 
 const app = express();
 
-// listen to all methods
-app.all("/", (req, res) => {
-    res.json({ message: "server up and running" })
-})
+app.use("/api",apiRoutes);
 
 app.listen(PORT, () => {
     console.log("server running on port:" + PORT);
