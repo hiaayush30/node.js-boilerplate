@@ -3,8 +3,8 @@ import express from "express";
 
 const app = express();
 
-
-app.get("/", (req, res) => {
+// listen to all methods
+app.all("/", (req, res) => {
     res.json({ message: "server up and running" })
 })
 
