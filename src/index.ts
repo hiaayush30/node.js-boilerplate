@@ -1,11 +1,12 @@
-import { PORT } from "./config/index.js";
 import express from "express";
+import { logger, serverConfig } from "./config/index.js";
 import apiRoutes from "./routes/index.js";
 
 const app = express();
 
-app.use("/api",apiRoutes);
+app.use("/api", apiRoutes);
 
-app.listen(PORT, () => {
-    console.log("server running on port:" + PORT);
+app.listen(serverConfig.PORT, () => {
+    console.log("server running on port:" + serverConfig.PORT);
+    logger.info("Successfully started the server");
 })

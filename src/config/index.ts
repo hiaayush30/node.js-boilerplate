@@ -1,5 +1,7 @@
-import dotenv from "dotenv";
+import serverConfig from "./server.config.js"
+import logger from "./logger.config.js"
 
-dotenv.config();
-
-export const PORT = process.env.PORT;
+export {
+    serverConfig,
+    logger
+}

@@ -1,7 +1,8 @@
 import type { Request, Response } from "express";
+import { StatusCodes } from "http-status-codes";
 
 const info = (req: Request, res: Response) => {
-    return res.json({
+    return res.status(StatusCodes.OK).json({
         success: true,
         message: "API is live",
         error: {},
