@@ -34,12 +34,6 @@ This is the backend for a flight booking application. It is a production-grade s
 4. Create a `.env` file in the root directory and copy the contents of `.env.example` into it.
 5. Update the `.env` file with your configuration.
 
-### Environment Variables
-
-The following environment variables are used in this project:
-
-* `PORT`: The port on which the server will run.
-* `LOG_LEVEL`: The level of logging to use (e.g., `info`, `debug`, `error`).
 
 ### Running the application
 
@@ -100,12 +94,12 @@ The base URL for the API is `/api`. The following endpoints are available:
 ```
 
 * **`src/config`**: Contains the application configuration/setup files for any library or module like `dotenv` and `whinston`(logging library).
-* **`src/controllers`**: Contains the route handlers which are responsible for handling incoming requests and sending responses.
-* **`src/middlewares`**: Contains the custom middlewares that can be used in the application.
+* **`src/middlewares`**: Contains the custom middlewares that can be used in the application (validators, authenticators).
 * **`src/repositories`**: Contains the database logic for interacting with the database.
 * **`src/routes`**: Contains the API routes for different versions of the API.
+* **`src/controllers`**: Contains the route handlers (sort of last middleware) which are responsible for handling incoming requests and sending responses.
 * **`src/services`**: Contains the business logic of the application.
-* **`src/utils`**: Contains the utility functions that can be used across the application.
+* **`src/utils`**: Contains the utility functions that can be used across the application. (helper methods, error classes)
 
 ## Dependencies
 
