@@ -1,12 +1,24 @@
 import express from "express";
-import { logger, serverConfig } from "./config/index.js";
-import apiRoutes from "./routes/index.js";
+import { PORT } from "./config/server.config.js";
+import cookieParser from "cookie-parser";
+import { connectDB } from "./config/db.config.js";
 
 const app = express();
+app.use(cookieParser());
+app.use(express.json());
 
-app.use("/api", apiRoutes);
 
-app.listen(serverConfig.PORT, () => {
-    console.log("server running on port:" + serverConfig.PORT);
-    logger.info("Successfully started the server");
+app.get("/", (req, res) => {
+    res.json({
+        success: true,
+        message: "server up and running",
+        error: ""
+    })
 })
+
+connectDB()
+    .then(() => {
+        app.listen(PORT, () => {
+            console.log("server running on " + PORT)
+        })
+    })

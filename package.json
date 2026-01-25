@@ -1,25 +1,28 @@
 {
-  "name": "flight-booking-backend",
+  "name": "auth",
   "version": "1.0.0",
-  "description": "a backend for a flight booking app",
+  "description": "",
   "license": "ISC",
-  "author": "Aayush",
+  "author": "aayush jha",
   "type": "module",
   "main": "index.js",
   "scripts": {
     "start": "node ./dist/index.js",
-    "build": "npx tsc -b",
+    "build": "tsc -b",
     "dev": "nodemon src/index.ts"
   },
   "dependencies": {
-    "@types/express": "^5.0.6",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
-    "http-status-codes": "^2.3.0",
-    "typescript": "^5.9.3",
-    "winston": "^3.19.0"
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
     "nodemon": "^3.1.11",
     "ts-node": "^10.9.2"
   }
